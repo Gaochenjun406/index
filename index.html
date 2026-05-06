@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>高晨峻 - 前端开发工程师 个人简历</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 全局动画定义 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes lightBreath {
+    0% { box-shadow: 0 8px 30px rgba(44, 82, 130, 0.15); }
+    50% { box-shadow: 0 8px 35px rgba(49, 130, 206, 0.25); }
+    100% { box-shadow: 0 8px 30px rgba(44, 82, 130, 0.15); }
+}
+
+body {
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(135deg, #f0f4f8 0%, #e6edf7 100%);
+    background-size: 200% 200%;
+    animation: gradientFlow 15s ease infinite;
+    color: #333;
+    line-height: 1.8;
+    padding: 40px 20px;
+}
+
+.resume-wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(30, 60, 114, 0.15);
+    overflow: hidden;
+    animation: lightBreath 4s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+/* 头部横幅 */
+.resume-header {
+    background: linear-gradient(120deg, #2c5282, #3182ce);
+    background-size: 200% 200%;
+    animation: gradientFlow 8s ease infinite;
+    color: #fff;
+    padding: 40px;
+    text-align: center;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.resume-header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+    letter-spacing: 4px;
+    position: relative;
+    display: inline-block;
+}
+
+.resume-header .job {
+    font-size: 18px;
+    opacity: 0.9;
+    animation: fadeInUp 1s ease forwards;
+}
+
+/* 主体内容 */
+.resume-content {
+    padding: 35px 40px;
+}
+
+/* 标题样式 */
+.section-title {
+    font-size: 20px;
+    color: #2c5282;
+    border-left: 4px solid #3182ce;
+    padding-left: 12px;
+    margin: 30px 0 18px;
+    font-weight: 600;
+    animation: fadeInUp 0.6s ease forwards;
+    position: relative;
+    transition: all 0.3s;
+}
+
+.section-title:hover {
+    padding-left: 16px;
+    border-left-width: 6px;
+}
+
+/* 基本信息行 */
+.info-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    animation: fadeInUp 0.7s ease forwards;
+}
+
+.info-row span {
+    background: #f7f9fc;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #2c5282;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.info-row span:hover {
+    background: #eef4fb;
+    transform: scale(1.05);
+    border-color: #3182ce;
+    box-shadow: 0 3px 10px rgba(49,130,206,0.1);
+}
+
+/* 教育背景 */
+.edu-card {
+    background: #f7f9fc;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    animation: fadeInUp 0.8s ease forwards;
+    transition: all 0.3s ease;
+}
+
+.edu-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(44,82,130,0.1);
+}
+
+.edu-card p {
+    margin: 6px 0;
+}
+
+/* 技能表格 */
+.skill-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    animation: fadeInUp 0.9s ease forwards;
+}
+
+.skill-table th {
+    background: #2c5282;
+    color: #fff;
+    padding: 12px 15px;
+    text-align: left;
+    transition: all 0.3s;
+}
+
+.skill-table td {
+    background: #f7f9fc;
+    padding: 12px 15px;
+    border-bottom: 1px solid #fff;
+    transition: all 0.3s;
+}
+
+.skill-table tr:hover td {
+    background: #eef4fb;
+    transform: scale(1.01);
+}
+
+/* 项目卡片 */
+.project-card {
+    background: #f7f9fc;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    transition: all 0.3s ease;
+    animation: fadeInUp 1s ease forwards;
+    border: 1px solid transparent;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(44, 82, 130, 0.12);
+    border-color: #cbd5e0;
+}
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.project-name {
+    font-weight: 600;
+    color: #2c5282;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.project-card:hover .project-name {
+    color: #3182ce;
+}
+
+.project-time {
+    color: #666;
+    font-size: 14px;
+}
+
+.project-tech {
+    color: #3182ce;
+    font-size: 14px;
+    margin-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.project-card:hover .project-tech {
+    font-weight: 500;
+}
+
+.project-card ul {
+    padding-left: 20px;
+}
+
+.project-card li {
+    margin-bottom: 6px;
+    font-size: 15px;
+    transition: all 0.2s;
+}
+
+.project-card li:hover {
+    padding-left: 4px;
+    color: #2c5282;
+}
+
+/* 列表通用 */
+.normal-list {
+    padding-left: 20px;
+    animation: fadeInUp 1.1s ease forwards;
+}
+
+.normal-list li {
+    margin-bottom: 8px;
+    transition: all 0.2s;
+}
+
+.normal-list li:hover {
+    padding-left: 4px;
+    color: #2c5282;
+}
+
+/* 自我评价 */
+.eval-text {
+    background: linear-gradient(90deg, #f7f9fc, #eef4fb);
+    background-size: 200% 200%;
+    animation: gradientFlow 10s ease infinite;
+    padding: 20px;
+    border-radius: 12px;
+    text-indent: 2em;
+    animation: fadeInUp 1.2s ease forwards, gradientFlow 10s ease infinite;
+    transition: all 0.3s;
+}
+
+.eval-text:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(44,82,130,0.1);
+}
+
+/* 底部 */
+.footer-tip {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 14px;
+    border-top: 1px solid #eee;
+    animation: fadeInUp 1.3s ease forwards;
+}
+
+/* 响应式适配手机 */
+@media (max-width: 768px) {
+    .resume-header {
+        padding: 25px;
+    }
+    .resume-header h1 {
+        font-size: 28px;
+    }
+    .resume-content {
+        padding: 20px;
+    }
+    .info-row {
+        gap: 10px;
+    }
+    .project-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
+</style>
+</head>
+<body>
+<div class="resume-wrap">
+    <!-- 头部 -->
+    <div class="resume-header">
+        <h1>高晨峻</h1>
+        <div class="job">求职意向：前端开发工程师 | 全栈AI方向</div>
+    </div>
+
+    <!-- 内容主体 -->
+    <div class="resume-content">
+        <!-- 基本信息 -->
+        <div class="section-title">一、基本信息</div>
+        <div class="info-row">
+            <span>姓名：高晨峻</span>
+            <span>性别：男</span>
+            <span>年龄：21</span>
+        </div>
+        <div class="info-row">
+            <span>电话：15026019500</span>
+            <span>邮箱：1809822531@qq.com</span>
+        </div>
+
+        <!-- 教育背景 -->
+        <div class="section-title">二、教育背景</div>
+        <div class="edu-card">
+            <p><strong>院校专业：</strong>大连东软信息学院 | 计算机科学与技术 | 本科</p>
+            <p><strong>就读时间：</strong>2023.09 - 2027.06</p>
+            <p><strong>核心课程：</strong>数据结构、Java/Python/C语言、数据库、计算机网络、OpenHarmony开发、互联网应用开发技术、高级网页设计、Web架构</p>
+            <p><strong>学业成绩：</strong>GPA：3.6/4.0，专业排名前15%</p>
+            <p><strong>荣誉奖项：</strong>校级二等奖学金（2022-2023）、三等奖学金（2023-2024）、优秀学生干部、创新创业先进个人</p>
+        </div>
+
+        <!-- 专业技能 -->
+        <div class="section-title">三、专业技能</div>
+        <table class="skill-table">
+            <thead>
+                <tr>
+                    <th>技能分类</th>
+                    <th>技术栈</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>前端开发</td>
+                    <td>HTML5/CSS3/JavaScript/TypeScript/ES6、Vue3+Pinia+ElementPlus/Vant、React、Electron、Uniapp、Nuxt、数据大屏、ECharts/DataV/G6/D3.js/Three.js/Mermaid/SVG/Canvas、Mock(json-server)</td>
+                </tr>
+                <tr>
+                    <td>AI与知识库</td>
+                    <td>CodeBuddy、Trae、Claude Code、LangChain、RAG知识库开发、AI原型设计</td>
+                </tr>
+                <tr>
+                    <td>后端框架</td>
+                    <td>Spring Boot、MyBatis/MyBatis-Plus、Koa2、Express、REST API</td>
+                </tr>
+                <tr>
+                    <td>数据库工具</td>
+                    <td>MySQL、Redis、MySQL Workbench</td>
+                </tr>
+                <tr>
+                    <td>移动端开发</td>
+                    <td>OpenHarmony鸿蒙ArkTS、Android Java</td>
+                </tr>
+                <tr>
+                    <td>工程化部署</td>
+                    <td>Git(GitHub/Gitee)、Docker、错误调试、全栈部署</td>
+                </tr>
+            </tbody>
+        </table>
+        <p style="margin-top:10px;"><strong>软实力：</strong>极强的学习能力与新技术接受能力，能够快速上手LangChain、知识库等前沿技术；日常通过AI工具辅助开发，关注AI工程化与可视化最佳实践。</p>
+
+        <!-- 项目经历 -->
+        <div class="section-title">四、项目经历</div>
+
+        <div class="project-card">
+            <div class="project-top">
+                <div class="project-name">1. 智能知识库问答助手（AI + 全栈）</div>
+                <div class="project-time">2024.09 - 至今</div>
+            </div>
+            <div class="project-tech">技术栈：LangChain + Koa2 + MySQL + Redis + Vue3 + G6/Three.js</div>
+            <ul>
+                <li>基于LangChain搭建RAG知识库，支持文档上传、切片、向量检索，集成大模型实现智能问答。</li>
+                <li>后端Koa2提供RESTful API，Redis缓存高频问答，提升访问速度。</li>
+                <li>前端Vue3搭建对话界面，G6绘制知识图谱、Three.js实现3D节点关系可视化。</li>
+                <li>使用json-server模拟早期API原型，高效完成前后端联调。</li>
+            </ul>
+        </div>
+
+        <div class="project-card">
+            <div class="project-top">
+                <div class="project-name">2. 智慧校园数据大屏系统（全栈 + 数据可视化）</div>
+                <div class="project-time">2024.07 - 2024.10</div>
+            </div>
+            <div class="project-tech">技术栈：Spring Boot + MyBatis-Plus + MySQL + Redis + Vue3 + ECharts/DataV/G6/D3</div>
+            <ul>
+                <li>后端基于Spring Boot+MyBatis-Plus开发业务接口，Redis缓存热点大屏数据。</li>
+                <li>集成ECharts、DataV、G6、D3多可视化库，实现折线图、数字翻牌、设备拓扑、关系网络图。</li>
+                <li>使用MySQL Workbench设计数据库，json-server模拟设备数据源快速开发。</li>
+            </ul>
+        </div>
+
+        <div class="project-card">
+            <div class="project-top">
+                <div class="project-name">3. 京东电商网站仿制 + 小程序版</div>
+                <div class="project-time">2024.02 - 2024.04</div>
+            </div>
+            <div class="project-tech">技术栈：Vue3 + Pinia + TS + ElementPlus/Vant + Uniapp + Nuxt + Canvas/SVG</div>
+            <ul>
+                <li>仿制京东PC端与移动端页面，Uniapp跨端开发微信小程序，业务代码复用。</li>
+                <li>Canvas绘制商品热度雷达图，SVG实现优惠券进度条动态动画效果。</li>
+                <li>基于json-server搭建Mock服务，独立完成前后端数据交互模拟。</li>
+            </ul>
+        </div>
+
+        <div class="project-card">
+            <div class="project-top">
+                <div class="project-name">4. OpenHarmony智能备忘录（鸿蒙原生）</div>
+                <div class="project-time">2024.03 - 2024.06</div>
+            </div>
+            <div class="project-tech">技术栈：OpenHarmony + ArkTS + Canvas + DevEco Studio</div>
+            <ul>
+                <li>采用ArkTS声明式范式开发鸿蒙原生应用，实现备忘录增删改查、标签分类、定时提醒。</li>
+                <li>集成Canvas实现手写涂鸦功能，支持笔记手绘示意图添加。</li>
+                <li>项目获课程优秀设计奖，具备鸿蒙开发与前端图形绘制实战能力。</li>
+            </ul>
+        </div>
+
+        <!-- 其他实践 -->
+        <div class="section-title">五、其他实践与成果</div>
+        <ul class="normal-list">
+            <li>担任班级学习委员，组织编程学习小组，班级专业通过率提升至98%。</li>
+            <li>SOVO大学生创业中心成员，参与项目孵化，组织AI编程技术分享讲座。</li>
+            <li>个人开源：GitHub维护「AI-tools」仓库，收录LangChain代码、json-server模板、MCP示例。</li>
+            <li>坚持持续学习，每周跟进AI工程化、前端可视化前沿技术动态，沉淀最佳实践。</li>
+        </ul>
+
+        <!-- 自我评价 -->
+        <div class="section-title">六、自我评价</div>
+        <div class="eval-text">
+            大连东软信息学院科班出身，具备扎实的全栈开发能力与强烈的技术热情。前端熟练掌握Vue/React/Uniapp生态，深耕数据大屏与多维数据可视化开发；AI方向可基于LangChain快速搭建RAG知识库，擅长借助AI工具提升开发效率。后端熟悉Spring Boot、MyBatis、Redis及Koa2全栈开发，熟练使用Mock、Git、Docker工程化流程。学习能力突出，乐于探索前沿技术并落地实战，具备良好的团队协作与问题排查能力，立志成长为懂业务、能落地的全栈+AI复合型工程师。
+        </div>
+
+        <!-- 作品链接 -->
+        <div class="section-title">七、附件与作品链接</div>
+        <ul class="normal-list">
+            <li>GitHub：github.com/xxx（含知识库问答、校园大屏、电商小程序源码及Mock示例）</li>
+            <li>鸿蒙备忘录演示视频、数据大屏在线Demo（可后续补充链接）</li>
+        </ul>
+    </div>
+
+    <div class="footer-tip">
+        高晨峻 · 个人前端简历 | 2026
+    </div>
+</div>
+</body>
+</html>
